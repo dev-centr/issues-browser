@@ -5,6 +5,7 @@ command "issues-browser" {
     homepage "https://github.com/dev-centr/issues-browser"
     docs "https://docs.devcentr.org/issues-browser/"
     issues "https://github.com/dev-centr/issues-browser/issues"
+    background "#17110E"
     topic "usage" {
         summary "Common commands"
         content """
