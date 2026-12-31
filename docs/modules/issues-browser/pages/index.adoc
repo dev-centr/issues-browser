@@ -1,6 +1,10 @@
 = Issues Browser
+:page-aliases: home::tools/issues-browser.adoc, home::tools/issue-tracker.adoc
 
 Issues Browser is a local **forge metadata backup** and offline browser for issues, pull requests, and discussions. It syncs correspondence into SQLite under a central `.issues/archives` tree so you can search offline and keep history if a remote disappears.
+
+Repository::
+https://github.com/dev-centr/issues-browser
 
 It is an early **mirror-backup wedge**: consumer-owned copies of forge correspondence that agents and humans can query without relying only on the host UI. The longer arc (provider-native vector/hybrid search + API-compatible backup providers) is documented as link:https://docs.devcentr.org/general-knowledge/explanation/internet-architecture/provider-search-and-mirror-backups/[Provider search and mirror backups].
 
@@ -11,9 +15,11 @@ It is not a ticket tracker for filing new work. Personal draft/submit workflows 
 * Central archives: `archives/<host>/<owner>/<repo>/database.sqlite`
 * Issues + **PRs by default** + discussions
 * Sync guardrails for large/forked repos
-* CLI with https://github.com/FreeCLI/prohelp[ProHelp] progressive help (`?`)
+* CLI with https://github.com/FreeCLI/prohelp[ProHelp] progressive help (`?`), DlangUI GUI
 * `issuesd` daemon + system tray for monitored repos
 * SDLang forge profiles (GitHub implemented; GitLab stub)
+
+NOTE: Formerly named `issue-tracker`. Prefer `issues-browser` for new links.
 
 == Requirements
 
