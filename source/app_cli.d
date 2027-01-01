@@ -22,8 +22,18 @@ import issuesbrowser.ipc;
 import d2sqlite3;
 
 import issuesbrowser.prohelpcompat;
+import dui.cli_launch : CliLaunchSpec;
+import dui.window.cli_launch_window : runCliWithLaunchWindow;
+import tgc.gcobj;
 
-void main(string[] args) {
+int main(string[] args) {
+	CliLaunchSpec spec;
+	spec.toolName = "Issues Browser";
+	spec.designatedGuiTitle = "Issues Browser";
+	return runCliWithLaunchWindow(spec, () { runIssuesCli(args); return 0; });
+}
+
+void runIssuesCli(string[] args) {
 	// ProHelp-compatible intercept (help.kdl). Swap to FreeCLI/prohelp when DMD/LDC builds it here.
 	if (intercept(args))
 		return;

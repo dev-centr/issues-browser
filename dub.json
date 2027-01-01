@@ -54,6 +54,14 @@
 			"targetType": "executable",
 			"targetName": "issues-browser",
 			"mainSourceFile": "source/app_cli.d",
+			"dependencies": {
+				"dui": {
+					"repository": "git+https://github.com/dlang-supplemental/dui.git",
+					"version": "85d22e355e6cb573d0178d89941fbc1efe15c79e"
+				},
+				"tgc": "~>0.2.0"
+			},
+			"versions": ["Tgc_default"],
 			"excludedSourceFiles": [
 				"source/app_gui.d",
 				"source/app_daemon.d",
@@ -75,6 +83,14 @@
 			"targetType": "executable",
 			"targetName": "issuesd",
 			"mainSourceFile": "source/app_daemon.d",
+			"dependencies": {
+				"dui": {
+					"repository": "git+https://github.com/dlang-supplemental/dui.git",
+					"version": "85d22e355e6cb573d0178d89941fbc1efe15c79e"
+				},
+				"tgc": "~>0.2.0"
+			},
+			"versions": ["Tgc_default"],
 			"excludedSourceFiles": [
 				"source/app_gui.d",
 				"source/app_cli.d",

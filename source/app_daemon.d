@@ -11,8 +11,24 @@ import issuesbrowser.monitor;
 import issuesbrowser.ipc;
 import issuesbrowser.profiles;
 import issuesbrowser.types;
+import dui.cli_launch : CliLaunchSpec;
+import dui.window.cli_launch_window : runCliWithLaunchWindow, runServiceWithLaunchWindow;
+import tgc.gcobj;
 
-void main(string[] args) {
+int main(string[] args) {
+	CliLaunchSpec spec;
+	spec.toolName = "Issues Browser daemon";
+	spec.designatedGuiTitle = "Issues Browser";
+	bool once;
+	foreach (a; args[1 .. $])
+		if (a == "--once" || a == "-once")
+			once = true;
+	if (once)
+		return runCliWithLaunchWindow(spec, () { runIssuesDaemon(args); return 0; });
+	return runServiceWithLaunchWindow(spec, () { runIssuesDaemon(args); return 0; });
+}
+
+void runIssuesDaemon(string[] args) {
 	string root;
 	ushort port = defaultPort;
 	bool once;

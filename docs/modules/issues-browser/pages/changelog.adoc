@@ -4,6 +4,14 @@
 
 Timeline of Issues Browser functional changes. Detail pages live under `changelog-details/`.
 
+== 2027-01-01
+
+=== File-manager launch notice
+
+* Starting `issues-browser` or `issuesd` from a file manager shows a notice window with the command output.
+* The notice names the window `Issues Browser` and does not open it.
+* `issuesd` keeps running after the notice is closed.
+
 == 2026-12-12
 
 === Help examples follow FreeCLI
