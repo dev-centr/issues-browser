@@ -6,6 +6,10 @@ Timeline of Issues Browser functional changes. Detail pages live under `changelo
 
 == 2027-01-01
 
+=== Depend on DUI 0.8.20
+
+* Bumped the DUI pin to `0.8.20` so app borders stay untinted by default.
+
 === File-manager launch notice
 
 * Starting `issues-browser` or `issuesd` from a file manager shows a notice window with the command output.
