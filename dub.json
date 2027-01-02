@@ -7,7 +7,7 @@
 	"homepage": "https://github.com/dev-centr/issues-browser",
 	"documentationURL": "https://docs.devcentr.org/issues-browser/",
 	"dependencies": {
-		"app-essentials": "~>0.2.0",
+		"app-essentials": "~>0.3.2",
 		"d2sqlite3": "~>1.0.0",
 		"stdx-allocator": "~>3.0.2",
 		"kdl": "~>0.2.0",

@@ -1,3 +1,9 @@
 = Changelog
+== 2027-01-01
+
+=== App Updater launch gate
+
+* Uses app-essentials 0.3.2, so launch asks the suite App Updater and Check for updates talks to that service when it is running.
+
 
 The canonical changelog is published on the Dev-Centr docs hub at https://docs.devcentr.org/tools/issues-browser/changelog/ (source: `docs/modules/issues-browser/pages/changelog.adoc`).
